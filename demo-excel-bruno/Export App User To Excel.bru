@@ -1,0 +1,11 @@
+meta {
+  name: Export App User To Excel
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{url}}/user/export-data
+  body: none
+  auth: inherit
+}
